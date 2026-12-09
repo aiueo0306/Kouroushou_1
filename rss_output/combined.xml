@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 08 Dec 2026 22:43:39 +0000</lastBuildDate><item><title>【社会保障審議会(医療部会)】回数
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 09 Dec 2026 07:17:07 +0000</lastBuildDate><item><title>【社会保障審議会(医療部会)】回数
 開催日
 議題等
 議事録／議事要旨
@@ -19,7 +19,33 @@
 議題等
 議事録／議事要旨
 資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-07】第140回
+開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-14】第141回
+
+
+2026年12月14日（令和8年12月14日）
+
+	持続可能性の確保
+	要介護認定の調査の委託
+	その他
+
+
+－
+－
+
+開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>第141回
+
+
+2026年12月14日（令和8年12月14日）
+
+	持続可能性の確保
+	要介護認定の調査の委託
+	その他
+
+
+－
+－
+
+開催案内</description><guid isPermaLink="false">urn:newsitem:ee56b925259f032d3f8f1b87946df890f2178b16</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-07】第140回
 
 
 2026年12月7日（令和8年12月7日）
@@ -78,10 +104,15 @@
 
 
 －
-－
+
+資料等NEW
+12月9日
+
+
+
 
 開催案内NEW
-12月7日</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>第224回
+12月7日</title><link>https://www.mhlw.go.jp/stf/newpage_77824.html</link><description>第224回
 
 
 2026年12月9日（令和8年12月9日）
@@ -92,10 +123,15 @@
 
 
 －
-－
+
+資料等NEW
+12月9日
+
+
+
 
 開催案内NEW
-12月7日</description><guid isPermaLink="false">urn:newsitem:193eb6be3b6592708ec7bd8036989a561b1869e6</guid><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護給付費分科会）】回数
+12月7日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_77824.html#20261209</guid><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護給付費分科会）】回数
 開催日
 議題等
 議事録／議事要旨

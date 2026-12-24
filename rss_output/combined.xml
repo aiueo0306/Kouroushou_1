@@ -1,83 +1,79 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 24 Dec 2026 03:54:21 +0000</lastBuildDate><item><title>【社会保障審議会（介護給付費分科会）】回数
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Thu, 24 Dec 2026 11:02:16 +0000</lastBuildDate><item><title>【社会保障審議会（医療保険部会）】回数
 開催日
 議題等
 議事録／議事要旨
 資料等
-開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698_00022.html</link><description>回数
+開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>回数
 開催日
 議題等
 議事録／議事要旨
 資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:9f290209f3af4fc0d03a5be4050de9242cbf1d1e</guid></item><item><title>【社会保障審議会（介護給付費分科会）】【2026-11-26】第277回
-
-
-2026年11月26日（令和8年11月26日）
-１．令和９年度介護報酬改定に向けて
-（１）横断的事項
-（認知症への対応力強化、科学的介護情報システム（LIFE）、住まいの形態に合わせたサービス提供に係る報酬の在り方、その他（医師の常勤要件、オンライン診療、利用者数等に係る「前年度の平均値」の考え方等））
-－
-
-資料NEW
-11月26日
-
-
-
-
-開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_77542.html</link><description>第277回
-
-
-2026年11月26日（令和8年11月26日）
-１．令和９年度介護報酬改定に向けて
-（１）横断的事項
-（認知症への対応力強化、科学的介護情報システム（LIFE）、住まいの形態に合わせたサービス提供に係る報酬の在り方、その他（医師の常勤要件、オンライン診療、利用者数等に係る「前年度の平均値」の考え方等））
-－
-
-資料NEW
-11月26日
-
-
-
-
-開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_77542.html#20261126</guid><pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会(医療部会)】回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126719.html</link><description>回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:937c7e1eb369bc0e79d7690f08fdfdec93526df3</guid></item><item><title>【社会保障審議会(医療部会)】【2026-12-24】第132回
+開催案内</description><guid isPermaLink="false">urn:newsitem:af8ab4bda92465ee742899c5852ecc9c889708fa</guid></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】－
 
 
 2026年12月24日（令和8年12月24日）
-〇国家戦略特別区域法に基づく特例に係る今後の対応について
-〇医療法人制度の見直しについて
-〇医療法人の経営情報のデータベース（ＭＣＤＢ）について
-〇医療関係職種の安定的な養成･確保に関する検討会 中間とりまとめ
+社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
 －
 
-資料
+資料等NEW
+12月24日
 
 
 
-開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_78163.html</link><description>第132回
+－</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>－
 
 
 2026年12月24日（令和8年12月24日）
-〇国家戦略特別区域法に基づく特例に係る今後の対応について
-〇医療法人制度の見直しについて
-〇医療法人の経営情報のデータベース（ＭＣＤＢ）について
-〇医療関係職種の安定的な養成･確保に関する検討会 中間とりまとめ
+社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
 －
 
-資料
+資料等NEW
+12月24日
 
 
 
-開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78163.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】回数
+－</description><guid isPermaLink="false">urn:newsitem:a54cf2b03e6125c646f3b72525b6783eb622655e</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】第226回
+
+
+2026年12月24日（令和8年12月24日）
+
+	医療保険制度における出産に対する支援の強化について
+	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
+	マイナ保険証の円滑な利用について（報告）
+	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
+
+
+－
+
+資料等NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月24日</title><link>https://www.mhlw.go.jp/stf/newpage_78239.html</link><description>第226回
+
+
+2026年12月24日（令和8年12月24日）
+
+	医療保険制度における出産に対する支援の強化について
+	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
+	マイナ保険証の円滑な利用について（報告）
+	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
+
+
+－
+
+資料等NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月24日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78239.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】回数
 開催日
 議題等
 議事録／議事要旨
@@ -87,7 +83,31 @@
 議題等
 議事録／議事要旨
 資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】第143回
+開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】ー
+
+
+2026年12月24日（令和8年12月24日）
+介護保険制度の見直しに関する意見
+－
+
+意見NEW
+12月24日
+
+
+
+－</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>ー
+
+
+2026年12月24日（令和8年12月24日）
+介護保険制度の見直しに関する意見
+－
+
+意見NEW
+12月24日
+
+
+
+－</description><guid isPermaLink="false">urn:newsitem:1d5a71bcfd9891d116961e3ccce87e430e04b32a</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】第143回
 
 
 2026年12月24日（令和8年12月24日）
@@ -169,44 +189,82 @@
 
 
 開催案内NEW
-12月16日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78066.html#20261221</guid><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（医療保険部会）】回数
+12月16日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78066.html#20261221</guid><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護給付費分科会）】回数
 開催日
 議題等
 議事録／議事要旨
 資料等
-開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>回数
+開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698_00022.html</link><description>回数
 開催日
 議題等
 議事録／議事要旨
 資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:af8ab4bda92465ee742899c5852ecc9c889708fa</guid></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】第226回
+開催案内</description><guid isPermaLink="false">urn:newsitem:9f290209f3af4fc0d03a5be4050de9242cbf1d1e</guid></item><item><title>【社会保障審議会（介護給付費分科会）】【2026-11-26】第277回
+
+
+2026年11月26日（令和8年11月26日）
+１．令和９年度介護報酬改定に向けて
+（１）横断的事項
+（認知症への対応力強化、科学的介護情報システム（LIFE）、住まいの形態に合わせたサービス提供に係る報酬の在り方、その他（医師の常勤要件、オンライン診療、利用者数等に係る「前年度の平均値」の考え方等））
+－
+
+資料NEW
+11月26日
+
+
+
+
+開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_77542.html</link><description>第277回
+
+
+2026年11月26日（令和8年11月26日）
+１．令和９年度介護報酬改定に向けて
+（１）横断的事項
+（認知症への対応力強化、科学的介護情報システム（LIFE）、住まいの形態に合わせたサービス提供に係る報酬の在り方、その他（医師の常勤要件、オンライン診療、利用者数等に係る「前年度の平均値」の考え方等））
+－
+
+資料NEW
+11月26日
+
+
+
+
+開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_77542.html#20261126</guid><pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会(医療部会)】回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126719.html</link><description>回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</description><guid isPermaLink="false">urn:newsitem:937c7e1eb369bc0e79d7690f08fdfdec93526df3</guid></item><item><title>【社会保障審議会(医療部会)】【2026-12-24】第132回
 
 
 2026年12月24日（令和8年12月24日）
-
-	医療保険制度における出産に対する支援の強化について
-	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
-	マイナ保険証の円滑な利用について（報告）
-	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
-
-
-－
+〇国家戦略特別区域法に基づく特例に係る今後の対応について
+〇医療法人制度の見直しについて
+〇医療法人の経営情報のデータベース（ＭＣＤＢ）について
+〇医療関係職種の安定的な養成･確保に関する検討会 中間とりまとめ
 －
 
-開催案内NEW
-12月24日</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>第226回
+資料
+
+
+
+開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_78163.html</link><description>第132回
 
 
 2026年12月24日（令和8年12月24日）
-
-	医療保険制度における出産に対する支援の強化について
-	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
-	マイナ保険証の円滑な利用について（報告）
-	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
-
-
-－
+〇国家戦略特別区域法に基づく特例に係る今後の対応について
+〇医療法人制度の見直しについて
+〇医療法人の経営情報のデータベース（ＭＣＤＢ）について
+〇医療関係職種の安定的な養成･確保に関する検討会 中間とりまとめ
 －
 
-開催案内NEW
-12月24日</description><guid isPermaLink="false">urn:newsitem:7a44f3e11f4bb6426ae8042f2823d87d9faf6cca</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
+資料
+
+
+
+開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78163.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>

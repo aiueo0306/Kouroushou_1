@@ -1,149 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 26 Dec 2026 01:55:14 +0000</lastBuildDate><item><title>【社会保障審議会（医療保険部会）】回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:af8ab4bda92465ee742899c5852ecc9c889708fa</guid></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】－
-
-
-2026年12月24日（令和8年12月24日）
-社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
-－
-
-資料等NEW
-12月24日
-
-
-
-－</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>－
-
-
-2026年12月24日（令和8年12月24日）
-社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
-－
-
-資料等NEW
-12月24日
-
-
-
-－</description><guid isPermaLink="false">urn:newsitem:a54cf2b03e6125c646f3b72525b6783eb622655e</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】第226回
-
-
-2026年12月24日（令和8年12月24日）
-
-	医療保険制度における出産に対する支援の強化について
-	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
-	マイナ保険証の円滑な利用について（報告）
-	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
-
-
-－
-
-資料等NEW
-12月24日
-
-
-
-
-開催案内NEW
-12月24日</title><link>https://www.mhlw.go.jp/stf/newpage_78239.html</link><description>第226回
-
-
-2026年12月24日（令和8年12月24日）
-
-	医療保険制度における出産に対する支援の強化について
-	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
-	マイナ保険証の円滑な利用について（報告）
-	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
-
-
-－
-
-資料等NEW
-12月24日
-
-
-
-
-開催案内NEW
-12月24日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78239.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>回数
-開催日
-議題等
-議事録／議事要旨
-資料等
-開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】ー
-
-
-2026年12月24日（令和8年12月24日）
-介護保険制度の見直しに関する意見
-－
-
-意見NEW
-12月24日
-
-
-
-－</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>ー
-
-
-2026年12月24日（令和8年12月24日）
-介護保険制度の見直しに関する意見
-－
-
-意見NEW
-12月24日
-
-
-
-－</description><guid isPermaLink="false">urn:newsitem:1d5a71bcfd9891d116961e3ccce87e430e04b32a</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】第143回
-
-
-2026年12月24日（令和8年12月24日）
-
-	とりまとめに向けた議論
-	その他
-
-
-－
-
-資料NEW
-12月24日
-
-
-
-
-開催案内NEW
-12月22日</title><link>https://www.mhlw.go.jp/stf/newpage_78231.html</link><description>第143回
-
-
-2026年12月24日（令和8年12月24日）
-
-	とりまとめに向けた議論
-	その他
-
-
-－
-
-資料NEW
-12月24日
-
-
-
-
-開催案内NEW
-12月22日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78231.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護給付費分科会）】回数
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>製薬会社RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 26 Dec 2026 07:56:31 +0000</lastBuildDate><item><title>【社会保障審議会（介護給付費分科会）】回数
 開催日
 議題等
 議事録／議事要旨
@@ -221,4 +77,148 @@
 
 
 
-開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78163.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
+開催案内</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78163.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</description><guid isPermaLink="false">urn:newsitem:e1240e25bf5bccdfa450d2736681801ee719b8d2</guid></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】ー
+
+
+2026年12月24日（令和8年12月24日）
+介護保険制度の見直しに関する意見
+－
+
+意見NEW
+12月24日
+
+
+
+－</title><link>https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html</link><description>ー
+
+
+2026年12月24日（令和8年12月24日）
+介護保険制度の見直しに関する意見
+－
+
+意見NEW
+12月24日
+
+
+
+－</description><guid isPermaLink="false">urn:newsitem:1d5a71bcfd9891d116961e3ccce87e430e04b32a</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（介護保険部会）】【2026-12-24】第143回
+
+
+2026年12月24日（令和8年12月24日）
+
+	とりまとめに向けた議論
+	その他
+
+
+－
+
+資料NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月22日</title><link>https://www.mhlw.go.jp/stf/newpage_78231.html</link><description>第143回
+
+
+2026年12月24日（令和8年12月24日）
+
+	とりまとめに向けた議論
+	その他
+
+
+－
+
+資料NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月22日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78231.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（医療保険部会）】回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>回数
+開催日
+議題等
+議事録／議事要旨
+資料等
+開催案内</description><guid isPermaLink="false">urn:newsitem:af8ab4bda92465ee742899c5852ecc9c889708fa</guid></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】－
+
+
+2026年12月24日（令和8年12月24日）
+社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
+－
+
+資料等NEW
+12月24日
+
+
+
+－</title><link>https://www.mhlw.go.jp/stf/newpage_28708.html</link><description>－
+
+
+2026年12月24日（令和8年12月24日）
+社会保障審議会医療保険部会における「医療保険制度における出産に対する支援の強化に関する議論の整理」について
+－
+
+資料等NEW
+12月24日
+
+
+
+－</description><guid isPermaLink="false">urn:newsitem:a54cf2b03e6125c646f3b72525b6783eb622655e</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【社会保障審議会（医療保険部会）】【2026-12-24】第226回
+
+
+2026年12月24日（令和8年12月24日）
+
+	医療保険制度における出産に対する支援の強化について
+	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
+	マイナ保険証の円滑な利用について（報告）
+	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
+
+
+－
+
+資料等NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月24日</title><link>https://www.mhlw.go.jp/stf/newpage_78239.html</link><description>第226回
+
+
+2026年12月24日（令和8年12月24日）
+
+	医療保険制度における出産に対する支援の強化について
+	飲食料品に係る消費税率の引下げを踏まえた入院時の食費の基準における対応について
+	マイナ保険証の円滑な利用について（報告）
+	次世代医療基盤法における加工困難な医療等情報の利活用及び公的DBとの連結解析について（報告）
+
+
+－
+
+資料等NEW
+12月24日
+
+
+
+
+開催案内NEW
+12月24日</description><guid isPermaLink="false">https://www.mhlw.go.jp/stf/newpage_78239.html#20261224</guid><pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
